@@ -5,14 +5,15 @@
     	
 
     	<style type="text/css">
-    		.h1{
-    			font-color:#DC143C;
+    		 .demo-1 h1{
+    			color:#00008B;
     		}
     	</style>
     </head>
 
 
   <body>
+  	<ul class= demo-1>
   	
   	  <h1>Marque seu turno:</h1>
 
@@ -29,9 +30,10 @@
 			
 			<input type="submit" value="Enviar" />
 			<input type="reset" value="Cancelar" />
-			</form>
+		</form>
+		</ul>
 
-			
+		
 		<h1>Houve transporte hoje?</h1>
 <form method="post" action="cadastrar-dados.php">
 
