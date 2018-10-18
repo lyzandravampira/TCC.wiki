@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html>
     <head>
@@ -17,9 +18,30 @@
               position:fixed;
               width:100%;
               height:800px;
-              background:url("https://i.imgur.com/BGiH2Yb.png") no-repeat;
+              background:url("https://i.imgur.com/cbbaSJ3.png") no-repeat;
               background-size:100% 100%;
             }
+
+             .nomeCima { 
+                text-align: justify;
+                font-size:65px;
+                font-family:'Secular One', sans-serif;
+                color:  #FFA500;
+                text-shadow: 6px 6px 6px #000000;
+                line-height: 240px;
+                margin-left: 27%;
+                width: 60%;
+            }
+            .nomeBaixo{
+                text-align: justify;
+                font-size:14px;
+                font-family:'Secular One', sans-serif;
+                color:  #000000;
+                line-height:30px;
+                margin-left:21%;
+                width: 60%;
+            }
+
             article{
               float:left;
               width:60%;
@@ -37,13 +59,28 @@
     
     <body> 
 
+
       <div class="background-pagina">
+
         <!--bagkground-->
       </div>
 
+       <section class="nomeCima">
+
+            <h1>Transporte Escolar</h1> 
+            
+        </section>
+
+        <section class="nomeBaixo">
+
+            <h2>      O Ministério da Educação através do FNDE – Fundo Nacional de Desenvolvimento da Educação executa dois programas voltados ao transporte dos estudantes: o Programa Nacional de Transporte Escolar (PNTE) e o Programa Nacional de Apoio ao Transporte do Escolar (Pnate).12</h2>
+            <h2>      No momento em que os Municípios discutem o comprometimento crescente das receitas com a manutenção e o desenvolvimento do ensino, é conveniente uma análise do âmbito de sua atuação, especialmente quanto ao transporte escolar.</h2>
+            
+        </section>
+
       <article>
         <h1>SEU TRANSPORTE ESCOLAR ESTÁ EM DIAS?</h1>
-        <h2>Ajude-nos votanto </h2>
+        <h2>Ajude-nos votando</h2>
           <form>
            Escolha sua cidade<br>
           <input  type="text" name="escolhaSuaCidade"><br>
