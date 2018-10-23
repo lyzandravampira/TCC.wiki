@@ -14,6 +14,8 @@
     			color:#FFD700;
     		}
 
+
+
     	.background-pagina{
           z-index:-1;
           float:left;
@@ -28,14 +30,12 @@
 
         .demo-1{
           float:left;
+          margin-left:35%;
           width:30%;
-          height:;
           margin-top:260px;
-          margin-left:40%;
           background-color:#FFF;
           border-radius:20px;
           padding:20px;
-
 
         }
 
@@ -69,6 +69,7 @@
 			background-color:#00BFFF;
 		}
 
+		
     	</style>
 
     	
@@ -91,10 +92,11 @@
                 <input type="radio" name="INFO[]" value="not"/> Noturno
                </p>
 	            <p>
-	           <input type="button" class=i2Style value="Enviar" />
-	            </p>
+	    		 <input type="button" class=i2Style value="Enviar" />
+			</p>
+	      </form>    
 
-		<h1>Houve transporte hoje?</h1>
+     <h1>Houve transporte hoje?</h1>
 
 		<form action="form-action.php" method="post">
             <p>
@@ -104,24 +106,25 @@
 	            <p>
 	           <input type="button" class=i2Style value="Enviar" />
 	           </p>
-	            
-	                
+	  
+		    </form>    
 		<h1>Houve Justificativa da prefeitura?</h1>
 	
 	 		<form action="form-action.php" method="post">
 	            <p>
 	                <input type="radio" name="INFO[]" value="sim"/>Sim
-	                <input type="radio" name="INFO[]" value="nao"/> Não 
-	                <input type="radio" name="INFO[]" value="bus"/> Ônibus Quebrou 
-	                <input type="radio" name="INFO[]" value="outro"/> Outros
+	                <input type="radio" name="INFO[]" value="nao"/>Não 
+	                <input type="radio" name="INFO[]" value="bus"/>Ônibus quebrou 
+	                <input type="radio" name="INFO[]" value="outro"/>Outros
 	               </p>
 		            <p>
 		           <input type="button" class=i2Style value="Enviar" />
-		            </p>
+		           </p>
+		       </form>
+		       
 
 			</ul>
 			
- 
 		
   </body>
 
