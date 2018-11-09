@@ -37,6 +37,7 @@
           border-radius:20px;
           padding:20px;
 
+
         }
 
 
@@ -44,7 +45,7 @@
 			font:bold 18px 'Crimson Text', serif;
 			font-style:normal;
 			color:#000000;
-			background:#778899;
+			background:#6495ED;
 			border:0px solid #ffffff;
 			text-shadow:-1px 1px 0px #fff;
 			box-shadow:0px 0px 7px #000000;
@@ -57,6 +58,7 @@
 			padding:5px 10px;
 			cursor:pointer;
 			transition:all 0.5s;
+
 		}
 
 		.demo-1 p{
@@ -91,9 +93,7 @@
                 <input type="radio" name="INFO[]" value="vesp"/> Vespertino
                 <input type="radio" name="INFO[]" value="not"/> Noturno
                </p>
-	            <p>
-	    		 <input type="button" class=i2Style value="Enviar" />
-			</p>
+	            
 	      </form>    
 
      <h1>Houve transporte hoje?</h1>
@@ -103,9 +103,7 @@
                 <input type="radio" name="INFO[]" value="sim"/>Sim
                 <input type="radio" name="INFO[]" value="nao"/> Não
                </p>
-	            <p>
-	           <input type="button" class=i2Style value="Enviar" />
-	           </p>
+	            
 	  
 		    </form>    
 		<h1>Houve Justificativa da prefeitura?</h1>
@@ -117,11 +115,11 @@
 	                <input type="radio" name="INFO[]" value="bus"/>Ônibus quebrou 
 	                <input type="radio" name="INFO[]" value="outro"/>Outros
 	               </p>
-		            <p>
+		          
+		       </form>
+		         <p>
 		           <input type="button" class=i2Style value="Enviar" />
 		           </p>
-		       </form>
-		       
 
 			</ul>
 			
