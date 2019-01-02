@@ -238,12 +238,18 @@
       <article>
         <h1>SEU TRANSPORTE ESCOLAR ESTÁ EM DIAS?</h1>
         <h2>Ajude-nos votando</h2>
-          <form>
-           Escolha sua cidade<br>
-          <input  type="text" name="escolhaSuaCidade"><br>
+          <form action="formAction.php" method="post">
+            <p>
+                <select name="cidades">
+                    <option>Selecione a cidade</option>
+                    <option value="1">Macau</option>
+                    <option value="2">Guamare</option>
+                    <option value="3">Alto do Rodrigues</option>
+                </select>
+                <input type="submit" value="Submit me!" />
+            </p>
           </form>
-      </article>
 
-      
+      </article>   
     </body>
 </html>
