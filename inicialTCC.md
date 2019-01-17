@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
     <head>
@@ -30,8 +29,8 @@
                 color:  #FFA500;
                 text-shadow: 6px 6px 6px #000000;
                 line-height: 250px;
-                margin-left: 27%;
-                width: 60%;
+                margin-left: 20%;
+                width: 70%;
             }
             .nomeBaixo{
                 text-align: justify;
@@ -44,14 +43,25 @@
             }
 
             article{
+              font:bold 18px 'Crimson Text', serif;
+              font-style:normal;
+              color:#2F4F4F;
+              text-align:center;
+              box-shadow:0px 0px 7px #000000;
+              -moz-box-shadow:0px 0px 7px #000000;
+              -webkit-box-shadow:0px 0px 7px #000000;
+              border-radius:20px 20px 20px 20px;
+              -moz-border-radius:20px 20px 20px 20px;
+              -webkit-border-radius:20px 20px 20px 20px;
               float:left;
               width:60%;
-              height:;
-              margin-top:80px;
+              height:60%;
+              margin-top:100px;
               margin-left:20%;
-              background-color:#FFF;
+              background-color:#B0C4DE;
               border-radius:10px;
               padding:20px;
+              margin-bottom: 20%;
             }
 
             .circular-menu {
@@ -198,10 +208,11 @@
     </head>
 
     
-      <body> 
+      <body>
 
 
       <div class="background-pagina">
+
 
         <!--bagkground-->
       </div>
@@ -222,6 +233,7 @@
 
                   <menu class="items-wrapper">
                     <a href="" class="menu-item fa">&#xf1fe;</a>
+                    <a href="" class="menu-item fa">&crarr;</a>
                   </menu>
 
                 </div>
